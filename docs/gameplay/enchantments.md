@@ -101,9 +101,9 @@ Achetées dans la boutique enchantement avec des dollars $ et non des Couronnes
 | Expérience III         | Pioche, Hache, Pelle | Chance de gagner plus d'exp (2-5) sur les minerais | 3s      | 45%            | Casser des minerais                                               |
 | Expérience IV          | Pioche, Hache, Pelle | Chance de gagner plus d'exp (2-5) sur les minerais | 4s      | 60%            | Casser des minerais                                               |
 | Expérience V           | Pioche, Hache, Pelle | Chance de gagner plus d'exp (2-5) sur les minerais | 5s      | 75%            | Casser des minerais                                               |
-| Haste de bloc I        | Pioche, Hache, Pelle | Chance d'obtenir l'effet célérité I (2s)          | 3s       | 15%            | Casser des minerais                                               |
-| Haste de bloc II       | Pioche, Hache, Pelle | Chance d'obtenir l'effet célérité II (3s)         | 3s       | 25%            | Casser des minerais                                               |
-| Haste de bloc III      | Pioche, Hache, Pelle | Chance d'obtenir l'effet célérité III (4s)        | 3s       | 45%            | Casser des minerais                                               |
+| Haste de bloc I        | Pioche, Hache, Pelle | Chance d'obtenir l'effet célérité I (2s)          | 3s       | 15%            | Casser un blocs                                               |
+| Haste de bloc II       | Pioche, Hache, Pelle | Chance d'obtenir l'effet célérité II (3s)         | 3s       | 25%            | Casser un blocs                                               |
+| Haste de bloc III      | Pioche, Hache, Pelle | Chance d'obtenir l'effet célérité III (4s)        | 3s       | 45%            | Casser un blocs                                               |
 | Recycleur I            | Pioche         | Chance de regagner de l'air lors du minage sous l'eau | 3s    | 30%            | Miner dans l'eau                                                  |
 | Recycleur II           | Pioche         | Chance de regagner de l'air lors du minage sous l'eau | 3s    | 60%            | Miner dans l'eau                                                  |
 | Brillant I             | Casque         | Donne l'effet Night Vision                        | X        | 100%           | Port du casque                                                    |
@@ -580,12 +580,12 @@ Achetées dans la boutique enchantement avec des dollars $ et non des Couronnes
 | Détourner III           | Armure          | Inflige l'effet poison 1 (5s) et gagne l'effet régénération 1 (5s) | 20s | 10% | Prendre un coup (mob ou joueur) |
 | Détourner IV            | Armure          | Inflige l'effet poison 1 (5s) et gagne l'effet régénération 2 (3s) | 20s | 12% | Prendre un coup (mob ou joueur) |
 | Détourner V             | Armure          | Inflige l'effet poison 1 (5s) et gagne l'effet régénération 2 (5s) | 25s | 16% | Prendre un coup (mob ou joueur) |
-| Convulsion I            | Bottes          | Projette l'adversaire de 5 unités | 10s | 8% | Prendre un coup mob ou joueur |
-| Convulsion II           | Bottes          | Projette l'adversaire de 6 unités | 10s | 10% | Prendre un coup mob ou joueur |
-| Convulsion III          | Bottes          | Projette l'adversaire de 7 unités | 10s | 12% | Prendre un coup mob ou joueur |
-| Convulsion IV           | Bottes          | Projette l'adversaire de 8 unités | 10s | 14% | Prendre un coup mob ou joueur |
-| Convulsion V            | Bottes          | Projette l'adversaire de 9 unités | 10s | 16% | Prendre un coup mob ou joueur |
-| Convulsion VI           | Bottes          | Projette l'adversaire de 10 unités | 10s | 18% | Prendre un coup mob ou joueur |
+| Convulsion I            | Bottes          | Projette l'adversaire de 5 blocs | 10s | 8% | Prendre un coup mob ou joueur |
+| Convulsion II           | Bottes          | Projette l'adversaire de 6 blocs | 10s | 10% | Prendre un coup mob ou joueur |
+| Convulsion III          | Bottes          | Projette l'adversaire de 7 blocs | 10s | 12% | Prendre un coup mob ou joueur |
+| Convulsion IV           | Bottes          | Projette l'adversaire de 8 blocs | 10s | 14% | Prendre un coup mob ou joueur |
+| Convulsion V            | Bottes          | Projette l'adversaire de 9 blocs | 10s | 16% | Prendre un coup mob ou joueur |
+| Convulsion VI           | Bottes          | Projette l'adversaire de 10 blocs | 10s | 18% | Prendre un coup mob ou joueur |
 | Finka I                 | Plastron        | Chance de réduire les dégâts de 10% | 10s | 5% | Prendre un coup mob ou joueur |
 | Finka II                | Plastron        | Chance de réduire les dégâts de 20% | 10s | 10% | Prendre un coup mob ou joueur |
 | Finka III               | Plastron        | Chance de réduire les dégâts de 30% | 10s | 12% | Prendre un coup mob ou joueur |
@@ -645,9 +645,9 @@ Achetées dans la boutique enchantement avec des dollars $ et non des Couronnes
 | Strife I                | Trident         | Augmente les dégâts de mêlée du trident (15%) | 3s | 5% | Frapper (mob ou joueur) |
 | Strife II               | Trident         | Augmente les dégâts de mêlée du trident (25%) | 6s | 10% | Frapper (mob ou joueur) |
 | Strife III              | Trident         | Augmente les dégâts de mêlée du trident (30%) | 8s | 15% | Frapper (mob ou joueur) |
-| Lancement I             | Épée            | Projette en l'air de 8 unités | 15s | 20% | Clic droit |
-| Lancement II            | Épée            | Projette en l'air de 9 unités | 15s | 27% | Clic droit |
-| Lancement III           | Épée            | Projette en l'air de 10 unités | 10s | 35% | Clic droit |
+| Lancement I             | Épée            | Projette en l'air de 8 blocs | 15s | 20% | Clic droit |
+| Lancement II            | Épée            | Projette en l'air de 9 blocs | 15s | 27% | Clic droit |
+| Lancement III           | Épée            | Projette en l'air de 10 blocs | 10s | 35% | Clic droit |
 | Tueur de Raid I | Épée, Hache | Augmente les dégâts de 80% à 120% contre les mobs de raids | X | 100% | Frapper un mob de raid (Pillager, Vindicator, Evoker, Ravager, Vex, Witch) |
 | Renforcé (armure) I | Armure | Chance de réparer un peu la pièce d'armure | X | 5% | Miner ou frapper un monstre |
 | Renforcé (armure) II | Armure | Chance de réparer un peu la pièce d'armure | X | 10% | Miner ou frapper un monstre |
