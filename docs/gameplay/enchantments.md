@@ -619,10 +619,10 @@ Achetées dans la boutique enchantement avec des dollars $ et non des Couronnes
 | Surcharge I             | Armure          | Donne l'effet Health boost 1 (2 cœurs) | X | X | Port de l'armure |
 | Surcharge II            | Armure          | Donne l'effet Health boost 2 (4 cœurs) | X | X | Port de l'armure |
 | Surcharge III           | Armure          | Donne l'effet Health boost 3 (6 cœurs) | X | X | Port de l'armure |
-| Blindé I                | Armure          | Réduit les dégâts d'épée de 2% | 8s | 6% | Prendre un coup d'épée |
-| Blindé II               | Armure          | Réduit les dégâts d'épée de 4% | 8s | 12% | Prendre un coup d'épée |
-| Blindé III              | Armure          | Réduit les dégâts d'épée de 6% | 8s | 16% | Prendre un coup d'épée |
-| Blindé IV               | Armure          | Réduit les dégâts d'épée de 8% | 8s | 20% | Prendre un coup d'épée |
+| Blindé I                | Armure          | Réduit les dégâts d'épée de 2% | 8s | 6% | Prendre un coup d'épée d'un joueur |
+| Blindé II               | Armure          | Réduit les dégâts d'épée de 4% | 8s | 12% | Prendre un coup d'épée d'un joueur |
+| Blindé III              | Armure          | Réduit les dégâts d'épée de 6% | 8s | 16% | Prendre un coup d'épée d'un joueur |
+| Blindé IV               | Armure          | Réduit les dégâts d'épée de 8% | 8s | 20% | Prendre un coup d'épée d'un joueur |
 | Forgeron I              | Hache           | Récupère 3 de durabilité et divise les dégâts par 2 | 3s | 9% | Mettre un coup (mob ou joueur) |
 | Forgeron II             | Hache           | Récupère 3 de durabilité et divise les dégâts par 2 | 3s | 15% | Mettre un coup (mob ou joueur) |
 | Forgeron III            | Hache           | Récupère 3 de durabilité et divise les dégâts par 2 | 3s | 23% | Mettre un coup (mob ou joueur) |
